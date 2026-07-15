@@ -259,65 +259,65 @@ Platform hosting, analytics dashboard, PWA, and much of the production hardening
 
 ## 🖼️ Screenshots
 
-### Role-based dashboard
+### Teacher dashboard
 
-![Student / teacher dashboard](assets/dashboard.png)
+![Teacher dashboard](assets/dashboard.png)
 
-*Role-based home dashboard — onboarding checklist, progress summaries, and teacher alerts for missing reflections.*
+*Teacher home — quick actions, missing-reflection alert, cohort stats, and a per-student progress table across workflows, goals, tasks, habits, and wellbeing.*
 
-### Learning Journal
+### Workflows
 
-![Learning Journal](assets/journal.png)
+![Workflow detail](assets/workflows.png)
 
-*Daily journal entries with mood, tags, privacy controls, and teacher feedback.*
+*Teacher-defined workflow with step progress (e.g. BeatBot team project), linked materials, and editable step management.*
 
 ### Goals & milestones
 
-![Goals](assets/goals.png)
+![Goal detail](assets/goals.png)
 
-*Hard / soft / language goals with milestones and staff-assigned enrollments.*
+*Goal detail with enrollment overview, milestone checklist, linked materials, and structured teacher feedback.*
 
-### Tasks & enrollments
+### Tasks
 
-![Tasks](assets/tasks.png)
+![Student tasks](assets/tasks.png)
 
-*Personal and teacher-assigned tasks with per-student enrollment and subtask progress.*
+*Staff view of student tasks — filters by student / type / status, individual and cohort assignments with priority and due dates.*
 
-### Weekly reflections
+### Habits
 
-![Reflections](assets/reflections.png)
+![Habit tracking](assets/habits.png)
 
-*Structured weekly check-ins with well-being fields and staff visibility.*
+*Habit detail with weekly target, streak, day-by-day completion grid, and a teacher feedback form.*
 
-### Habits & streaks
+### Reflections
 
-![Habits](assets/habits.png)
+![Weekly reflection](assets/reflection.png)
 
-*Habit tracking with weekly targets, streaks, and share-to-Group-Space snapshots.*
+*Structured weekly reflection — expectations, final notes, emoji wellbeing check-in, and teacher feedback.*
 
 ### Group Space
 
-![Group Space feed](assets/group-space.png)
+![Group Space chat](assets/group_space.png)
 
-*Group feed with posts, comments, pins, file sharing, and achievement share panel.*
+*Group chat feed with shared task snapshots and Google Drive / resource cards alongside regular messages.*
 
-### Resources & workflows
+### Resources
 
-![Resources / Workflows](assets/resources-workflows.png)
+![Resources themes](assets/resources.png)
 
-*Resource boards and teacher-defined workflow paths linked to learning goals.*
+*Curated resource themes — personal, group, and themed material collections linked to workflows and goals.*
 
-### Admin analytics
+### Profile
 
-![Platform analytics](assets/analytics.png)
+![My Profile](assets/profile.png)
 
-*Engagement charts, reflection rates, goal completion, cohort comparison, and at-risk students.*
+*Profile settings — display name and photo, role badge, security (password / 2FA), data export, and shortcuts to notifications.*
 
-### Dark mode & PWA
+### Notification settings
 
-![Dark mode](assets/dark-mode.png)
+![Notification settings](assets/notification-settings.png)
 
-*System-aware dark mode and installable Progressive Web App experience.*
+*Per-channel notification matrix (in-app, email, Slack), Slack connection status, and digest frequency controls.*
 
 ---
 
@@ -327,6 +327,7 @@ Platform hosting, analytics dashboard, PWA, and much of the production hardening
 |---|---|
 | **Product** | Learning Journey Hub (PowerHUB) |
 | **Organization** | [Powercoders](https://powercoders.org) |
+| **Contact / Product Owner** | _TBD — pending permission to publish contact details_ |
 
 The original application repository is **private**. This repository is a **documentation-only portfolio case study** — it does not contain source code.
 
