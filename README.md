@@ -237,7 +237,7 @@ Developed as a **team project** with **2 developers** and **1 tester**.
 | Role | Person | Focus (in brief) |
 |------|--------|------------------|
 | Developer | [Yurii Leshko](https://github.com/YuriiLeshko) | Core product features across apps, notifications & Slack, Group Space, integrations, UI shell, tests/CI |
-| Developer / Maintainer | [Ali Sulaiman](https://github.com/alitech19) | Platform ops & production on Render, PWA, dark mode & UI polish, analytics, email/Sentry, performance |
+| Developer | [Ali Sulaiman](https://github.com/alitech19) | Platform ops & production on Render, PWA, dark mode & UI polish, analytics, email/Sentry, performance |
 | Tester / QA | [Pema Tsering](https://github.com/lotushub) | Quality assurance, usability validation, and workflow documentation |
 
 ### My role
@@ -327,7 +327,7 @@ Platform hosting, analytics dashboard, PWA, and much of the production hardening
 |---|---|
 | **Product** | Learning Journey Hub (PowerHUB) |
 | **Organization** | [Powercoders](https://powercoders.org) |
-| **Contact / Product Owner** | _TBD — pending permission to publish contact details_ |
+| **Contact / Product Owner** | [Anu Ylänen](https://www.linkedin.com/in/anujohanna/) — [anu.ylanen@powercoders.org](mailto:anu.ylanen@powercoders.org) |
 
 The original application repository is **private**. This repository is a **documentation-only portfolio case study** — it does not contain source code.
 
